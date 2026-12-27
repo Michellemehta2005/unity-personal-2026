@@ -62,3 +62,4 @@ Set up Git with a proper .gitignore before you write a single script, and turn o
 Unity is a trademark of Unity Technologies. Unity Personal 2026 is distributed by Unity Technologies, and licensing terms, platform support, and editor behavior are governed by their official documentation and your account agreement.
 
 <!-- m:4aa69464d5 -->
+
